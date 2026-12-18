@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3A4074">
+<title>Bonosha Enat Kale Heywet Church</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Ethiopic:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.intro{display:none}.app.is-splashing .app-bar__logo{opacity:1}</style></noscript>
+</head>
+<body>
+
+<div class="app is-splashing" id="app">
+
+  <header class="app-bar">
+    <img src="logo.png" alt="Bonosha Enat Kale Heywet Church logo" class="app-bar__logo">
+    <span class="app-bar__title">ቦኖሻ እናት ቃለ ሕይወት</span>
+  </header>
+
+  <main class="screens">
+
+    <!-- HOME -->
+    <section class="screen" id="screen-home" data-screen="home">
+      <div class="hero">
+        <p class="hero__eyebrow">Social media links</p>
+        <h1 class="hero__title">Follow Bonosha Enat Kale Heywet Church Using The Following Links</h1>
+        <p class="hero__text">ቦኖሻ እናት ቃለ ሕይወት ቤተ ክርስቲያን</p>
+      </div>
+
+      <!-- Replace YOUR_CHANNEL / YOUR_ACCOUNT below (and in the Channels cards) with the church's real account names -->
+      <div class="channel-list">
+        <a class="row" href="https://t.me/YOUR_CHANNEL" data-app="telegram" target="_blank" rel="noopener">
+          <span class="row__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l6 2.5 2.5 6.5L14 15l5 4z"/></svg>
+          </span>
+          <span class="row__body">
+            <span class="row__title">Telegram channel</span>
+            <span class="row__meta">Telegram · public channel</span>
+          </span>
+          <svg class="row__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </a>
+
+        <a class="row" href="https://www.instagram.com/YOUR_ACCOUNT/" data-app="instagram" target="_blank" rel="noopener">
+          <span class="row__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>
+          </span>
+          <span class="row__body">
+            <span class="row__title">Instagram account</span>
+            <span class="row__meta">Instagram · @YOUR_ACCOUNT</span>
+          </span>
+          <svg class="row__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </a>
+
+        <a class="row" href="https://www.youtube.com/@YOUR_CHANNEL" data-app="youtube" target="_blank" rel="noopener">
+          <span class="row__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9v6l5-3z"/></svg>
+          </span>
+          <span class="row__body">
+            <span class="row__title">YouTube channel</span>
+            <span class="row__meta">YouTube · @YOUR_CHANNEL</span>
+          </span>
+          <svg class="row__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </a>
+
+        <a class="row" href="https://www.tiktok.com/@YOUR_ACCOUNT" data-app="tiktok" target="_blank" rel="noopener">
+          <span class="row__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2 4.2 5 4.5"/></svg>
+          </span>
+          <span class="row__body">
+            <span class="row__title">TikTok account</span>
+            <span class="row__meta">TikTok · @YOUR_ACCOUNT</span>
+          </span>
+          <svg class="row__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- CHANNELS -->
+    <section class="screen screen--padded" id="screen-channels" data-screen="channels" hidden>
+      <h2 class="screen__title">Channels</h2>
+
+      <div class="segmented" role="tablist" aria-label="Choose a platform">
+        <button class="segmented__btn is-active" role="tab" aria-selected="true" data-platform="telegram" type="button">Telegram</button>
+        <button class="segmented__btn" role="tab" aria-selected="false" data-platform="instagram" type="button">Instagram</button>
+        <button class="segmented__btn" role="tab" aria-selected="false" data-platform="youtube" type="button">YouTube</button>
+        <button class="segmented__btn" role="tab" aria-selected="false" data-platform="tiktok" type="button">TikTok</button>
+      </div>
+
+      <article class="card" data-card="telegram">
+        <h3 class="card__title">Telegram channel</h3>
+        <img class="card__img" src="telegram.png" alt="Bonosha Enat Kale Heywet Church Telegram channel">
+        <p class="card__meta">Telegram · public channel</p>
+        <a class="btn" href="https://t.me/YOUR_CHANNEL" data-app="telegram" target="_blank" rel="noopener">Open Telegram</a>
+      </article>
+
+      <article class="card" data-card="instagram" hidden>
+        <h3 class="card__title">Instagram account</h3>
+        <img class="card__img" src="instagram.png" alt="Bonosha Enat Kale Heywet Church Instagram profile">
+        <p class="card__meta">Follow us on Instagram</p>
+        <a class="btn" href="https://www.instagram.com/YOUR_ACCOUNT/" data-app="instagram" target="_blank" rel="noopener">Open Instagram</a>
+      </article>
+
+      <article class="card" data-card="youtube" hidden>
+        <h3 class="card__title">YouTube channel</h3>
+        <img class="card__img" src="youtube.png" alt="Bonosha Enat Kale Heywet Church YouTube channel">
+        <p class="card__meta">Watch our videos on YouTube</p>
+        <a class="btn" href="https://www.youtube.com/@YOUR_CHANNEL" data-app="youtube" target="_blank" rel="noopener">Open YouTube</a>
+      </article>
+
+      <article class="card" data-card="tiktok" hidden>
+        <h3 class="card__title">TikTok account</h3>
+        <img class="card__img" src="tiktok.png" alt="Bonosha Enat Kale Heywet Church TikTok profile">
+        <p class="card__meta">Follow us on TikTok</p>
+        <a class="btn" href="https://www.tiktok.com/@YOUR_ACCOUNT" data-app="tiktok" target="_blank" rel="noopener">Open TikTok</a>
+      </article>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="screen screen--padded" id="screen-about" data-screen="about" hidden>
+      <h2 class="screen__title">About</h2>
+      <div class="card card--center">
+        <img class="about__wordmark" src="logo.png" alt="Bonosha Enat Kale Heywet Church logo">
+        <p class="about__text">Bonosha Enat Kale Heywet Church<br>ቦኖሻ እናት ቃለ ሕይወት ቤተ ክርስቲያን</p>
+      </div>
+      <button class="btn btn--button" id="replay" type="button">Replay intro</button>
+    </section>
+
+  </main>
+
+  <nav class="tabbar" aria-label="App sections">
+    <button class="tab is-active" data-tab="home" aria-current="page" type="button">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9H3z"/></svg>
+      <span>Home</span>
+    </button>
+    <button class="tab" data-tab="channels" type="button">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/></svg>
+      <span>Channels</span>
+    </button>
+    <button class="tab" data-tab="about" type="button">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+      <span>About</span>
+    </button>
+  </nav>
+
+  <!-- SPLASH / INTRO -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__panel intro__panel--l"></div>
+    <div class="intro__panel intro__panel--r"></div>
+    <canvas class="intro__fx" id="introFx"></canvas>
+
+    <div class="intro__lockup" id="introLockup">
+      <div class="intro__stage" id="introStage">
+        <div class="intro__decor">
+          <div class="intro__glow"></div>
+          <div class="intro__rays"></div>
+        </div>
+
+        <div class="intro__tilt" id="introTilt">
+          <div class="intro__tilt-inner">
+            <div class="intro__halo">
+              <svg class="intro__ring" viewBox="0 0 100 100">
+                <circle class="intro__track" cx="50" cy="50" r="48"/>
+                <circle class="intro__arc" id="introArc" cx="50" cy="50" r="48" pathLength="1"/>
+                <circle class="intro__head" id="introHead" cx="98" cy="50" r="1.7"/>
+              </svg>
+              <div class="intro__ripple"></div>
+              <div class="intro__ripple intro__ripple--2"></div>
+            </div>
+            <div class="intro__logo">
+              <img src="logo.png" alt="" id="introLogo">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="intro__caption">
+        <div class="intro__name" id="introName">ቦኖሻ እናት ቃለ ሕይወት ቤተ ክርስቲያን</div>
+        <div class="intro__motto">Bonosha Enat Kale Heywet Church</div>
+        <p class="intro__verse">“ወልድ ያለው ሕይወት አለው”
+          <span class="intro__ref">1 ዮሐንስ 5፡12</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

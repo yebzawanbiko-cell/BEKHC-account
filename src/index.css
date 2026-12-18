@@ -1,0 +1,214 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Ethiopic", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Ethiopic", system-ui, sans-serif;
+  --color-navy-950: #161936;
+  --color-navy-900: #1F244D;
+  --color-navy-800: #2C3263;
+  --color-navy-700: #3A4074;
+  --color-navy-600: #4C5494;
+  --color-navy-100: #EAECF6;
+  --color-navy-50: #F4F5FA;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAFBFD;
+    color: #161936;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* ---------- Subtle Architectural & Geometric Background Patterns ---------- */
+.bg-arch-pattern {
+  background-color: #FAFBFD;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(58, 64, 116, 0.06) 0%, transparent 45%),
+    radial-gradient(circle at 85% 28%, rgba(76, 84, 148, 0.05) 0%, transparent 42%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%233A4074' stroke-opacity='0.055' stroke-width='1'%3E%3Cpath d='M0 32h64M32 0v64'/%3E%3Cpath d='M32 14L50 32L32 50L14 32Z'/%3E%3Ccircle cx='32' cy='32' r='3'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: auto, auto, 64px 64px;
+}
+
+.bg-splash-pattern {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='0.05' stroke-width='1'%3E%3Cpath d='M36 0v72M0 36h72'/%3E%3Cpath d='M36 16L56 36L36 56L16 36Z'/%3E%3Ccircle cx='36' cy='36' r='10'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 72px 72px;
+}
+
+.bg-kinetic-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* ---------- Kinetic Motion-Graphics Keyframes ---------- */
+@keyframes kineticPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.84) translateY(12px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.03) translateY(-1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes kineticWordSlide {
+  0% {
+    opacity: 0;
+    transform: translateX(-14px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes gridRippleExpand {
+  0% {
+    opacity: 0.9;
+    transform: scale(0.35);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.3);
+  }
+}
+
+@keyframes waterWaveFlow {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes waterWaveRise {
+  0% {
+    opacity: 0.35;
+    transform: translateY(38%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+@keyframes badgeOrbitPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.45) translateY(10px);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.05) translateY(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes panelFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.992);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.kinetic-pop {
+  animation: kineticPopIn 0.52s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.kinetic-word {
+  animation: kineticWordSlide 0.42s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.grid-ripple {
+  animation: gridRippleExpand 1.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.wave-flow-front {
+  animation: waterWaveFlow 3.4s linear infinite;
+}
+
+.wave-flow-back {
+  animation: waterWaveFlow 5.2s linear infinite reverse;
+}
+
+.wave-rise {
+  animation: waterWaveRise 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.badge-pop {
+  animation: badgeOrbitPop 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hero-stagger-1 {
+  opacity: 0;
+  animation: heroFadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.05s forwards;
+}
+
+.hero-stagger-2 {
+  opacity: 0;
+  animation: heroFadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.13s forwards;
+}
+
+.hero-stagger-3 {
+  opacity: 0;
+  animation: heroFadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.21s forwards;
+}
+
+.panel-animate {
+  animation: panelFadeIn 0.26s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kinetic-pop,
+  .kinetic-word,
+  .grid-ripple,
+  .wave-flow-front,
+  .wave-flow-back,
+  .wave-rise,
+  .badge-pop,
+  .hero-stagger-1,
+  .hero-stagger-2,
+  .hero-stagger-3,
+  .panel-animate {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

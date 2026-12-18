@@ -1,0 +1,6 @@
+{
+  "name": "ቦኖሻ እናት ቃለ ሕይወት ቤተ ክርስቲያን",
+  "description": "የቦኖሻ እናት ቃለ ሕይወት ቤተ ክርስቲያን ይፋዊ የማኅበራዊ ሚዲያ አድራሻዎች።",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
