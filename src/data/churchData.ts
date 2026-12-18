@@ -18,7 +18,7 @@ export const CHURCH_INFO = {
   address: 'አድራሻ፡ ቦኖሻ፣ ሻሾጎ ወረዳ · ሀዲያ ዞን፣ ኢትዮጵያ',
   verse: '“ወልድ ያለው ሕይወት አለው”',
   verseRef: '1 ዮሐንስ 5፡12',
-  logoSrc: '/assets/aistudio/logo_6e0239c4.png',
+  logoSrc: './assets/aistudio/logo_6e0239c4.png',
 };
 
 export const CHURCH_CHANNELS: ChurchChannel[] = [

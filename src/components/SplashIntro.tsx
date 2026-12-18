@@ -45,7 +45,9 @@ export function SplashIntro({ isOpen, onComplete }: SplashIntroProps) {
       return;
     }
 
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduceMotion =
+      typeof window !== 'undefined' &&
+      Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches);
     if (reduceMotion) {
       setScene('finale');
       const exitT = window.setTimeout(() => setScene('exit'), 2000);
